@@ -37,17 +37,17 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  crypto: ^3.0.5
+  crypto: ^3.0.8
   cupertino_icons: ^2.0.0
   intl: ^0.20.3
   package_info_plus: ^10.2.2
   shared_preferences: ^2.3.0
-  mobile_scanner: ^7.4.2
+  mobile_scanner: ^7.5.1
   file_selector: ^1.1.0
   qr_flutter: ^4.1.0
   share_plus: ^13.3.1
   cross_file: ^0.3.4+2
-  flutter_lucide: ^1.47.0
+  flutter_lucide: ^1.94.0
   # Renders assets/brand/*.svg in MqMonogram. SVG sources live with the
   # repo so the brand mark is editable + diffable; PNGs in
   # assets/brand/source/ are exports for native icon/splash pipelines.
@@ -57,8 +57,8 @@ dependencies:
   # MqSplashScreen. The :create generator (run-time-only command) lives
   # in the same package; we still invoke it via `dart run` locally.
   flutter_native_splash: ^2.4.8
-  decimal: ^3.2.6
-  rational: ^2.2.3
+  decimal: ^3.2.7
+  rational: ^2.3.0
 
   # Structured-config parsers — used by the JSON / YAML / TOML tool. Both are
   # pure-Dart parsers (no UI), wrapped by lib/utils/yaml_parser.dart and
@@ -69,10 +69,10 @@ dependencies:
 
   # Dart has no built-in Unicode normalization API. This small pure-Dart
   # package provides the four standard forms used by Unicode Inspector.
-  unorm_dart: ^0.3.2
+  unorm_dart: ^0.3.4
 
   # Parser only. Rendering stays hand-rolled and Cupertino-only.
-  markdown: ^7.3.0
+  markdown: ^7.4.0
 
 dev_dependencies:
   flutter_test:
